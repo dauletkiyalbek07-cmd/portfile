@@ -1,11 +1,19 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Таргетолог Daulet - Запуск рекламы в Instagram, Facebook, TikTok</title>
-  <meta name="description" content="Профессиональный таргетолог. Настройка и ведение рекламы в соцсетях. Привлекаю клиентов и увеличиваю продажи для вашего бизнеса.">
-  <meta name="theme-color" content="#000000">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Таргетолог Daulet — Запуск рекламы в Instagram, Facebook, TikTok</title>
+  <meta name="description" content="Профессиональный таргетолог. Настройка и ведение рекламы в соцсетях. Привлекаю клиентов и увеличиваю продажи для вашего бизнеса. Реальные кейсы и отзывы." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" href="https://example.com/favicon.ico" type="image/x-icon" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Таргетолог Daulet — Привлекаю клиентов через рекламу" />
+  <meta property="og:description" content="Запускаю рекламу, которая приводит клиентов и продажи. Instagram, Facebook, TikTok." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com" />
+  <meta property="og:image" content="https://example.com/cover.jpg" />
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -15,7 +23,7 @@
       --fg: #0f172a;
       --muted: #64748b;
       --line: #e2e8f0;
-      --accent: #3b82f6;
+      --accent: #3b82f6; /* Изменен на синий (более доверительный) */
       --accent-contrast: #ffffff;
       --card: #f1f5f9;
       --radius: 12px;
@@ -23,13 +31,13 @@
       --shadow-hover: 0 10px 30px rgba(15, 23, 42, 0.1);
       --container: 1120px;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body { background: var(--bg); color: var(--fg); font-family: 'Inter', system-ui, sans-serif; scroll-behavior: smooth; line-height: 1.6; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; scroll-behavior: smooth; line-height: 1.6; }
     img { max-width: 100%; display: block; }
     a { color: inherit; text-decoration: none; transition: color 0.2s ease; }
     .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 20px; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 28px; border-radius: 999px; background: var(--accent); color: var(--accent-contrast); font-weight: 600; transition: all 0.3s ease; box-shadow: var(--shadow); border: none; cursor: pointer; }
-    .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); background: #2563eb; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 28px; border-radius: 999px; background: var(--accent); color: var(--accent-contrast); font-weight: 600; letter-spacing: 0.01em; transition: all 0.3s ease; box-shadow: var(--shadow); border: none; cursor: pointer; }
+    .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); background: #2563eb; /* Более темный оттенок акцентного */ }
     .btn.secondary { background: transparent; color: var(--accent); border: 1.5px solid var(--accent); }
     .btn.secondary:hover { background: rgba(59, 130, 246, 0.05); }
     .section { padding: 80px 0; }
@@ -38,46 +46,56 @@
     h1 { font-size: clamp(2.5rem, 5vw, 3.5rem); letter-spacing: -0.02em; }
     h2 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); letter-spacing: -0.01em; }
     .text-lead { font-size: clamp(1rem, 2.5vw, 1.25rem); color: var(--muted); max-width: 56ch; }
-    header { position: sticky; top: 0; z-index: 100; backdrop-filter: saturate(1.2) blur(10px); background: rgba(255,255,255,0.92); border-bottom: 1px solid var(--line); }
+    /* Header */
+    header { position: sticky; top: 0; z-index: 100; backdrop-filter: saturate(1.2) blur(10px); background: rgba(255,255,255,.92); border-bottom: 1px solid var(--line); }
     nav { display: flex; align-items: center; justify-content: space-between; height: 70px; }
     .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 0.02em; font-size: 1.1rem; }
     .logo-mark { width: 32px; height: 32px; border-radius: 8px; background: var(--accent); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; }
     .menu { display: flex; gap: 28px; align-items: center; }
     .menu a { color: var(--muted); font-weight: 500; font-size: 0.95rem; }
     .menu a:hover { color: var(--accent); }
+    /* Hero */
     .hero { padding: 100px 0 60px; }
     .hero-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 50px; align-items: center; }
     .eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; font-size: 0.8rem; color: var(--muted); margin-bottom: 1rem; background: var(--card); }
     .hero-cta { margin-top: 32px; display: flex; gap: 16px; flex-wrap: wrap; }
     .portrait { aspect-ratio: 4/5; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-hover); }
     .portrait img { width: 100%; height: 100%; object-fit: cover; }
+    /* Stats */
     .stats { display: flex; gap: 30px; margin-top: 40px; flex-wrap: wrap; }
     .stat-item { display: flex; flex-direction: column; }
     .stat-value { font-size: 2rem; font-weight: 700; color: var(--accent); }
     .stat-label { font-size: 0.9rem; color: var(--muted); }
+    /* Cards */
     .cards-grid, .cases-grid { display: grid; gap: 24px; }
     .cards-grid { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
     .cases-grid { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); }
     .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow); transition: all 0.3s ease; height: 100%; }
     .card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); }
-    .card-icon { font-size: 2rem; margin-bottom: 16px; color: var(--accent); }
+    .card-icon { font-size: 2rem; margin-bottom: 16px; color: var(--accent); } /* Можно заменить на SVG */
+    /* Cases */
     .case-card img { border-radius: var(--radius) var(--radius) 0 0; margin: -30px -30px 20px -30px; width: calc(100% + 60px); }
     .case-tag { display: inline-block; padding: 4px 12px; background: var(--accent); color: white; border-radius: 999px; font-size: 0.75rem; margin-bottom: 12px; }
+    /* Reviews */
     .review-card { position: relative; }
-    .review-card::before { content: '"'; font-size: 4rem; color: var(--line); position: absolute; top: -10px; left: 10px; line-height: 1; opacity: 0.5; }
+    .review-card::before { content: '"'; font-size: 4rem; color: var(--line); position: absolute; top: -10px; left: 10px; line-height: 1; opacity: .5; }
     .review-author { display: flex; align-items: center; gap: 12px; margin-top: 20px; }
     .review-avatar { width: 40px; height: 40px; border-radius: 50%; }
+    /* CTA Section */
     .cta-section { background: var(--accent); color: white; text-align: center; border: none; }
-    .cta-section .text-lead { color: rgba(255,255,255,0.9); }
+    .cta-section .text-lead { color: rgba(255,255,255,.9); }
     .cta-section .btn { background: white; color: var(--accent); }
     .cta-section .btn:hover { background: #f8fafc; }
+    /* Footer */
     footer { padding: 60px 0 40px; border-top: 1px solid var(--line); color: var(--muted); }
     .footer-grid { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: end; }
     .social-links { display: flex; gap: 16px; }
     .social-links a { color: var(--muted); }
     .social-links a:hover { color: var(--accent); }
     .fine { font-size: 0.85rem; }
+    /* Mobile Nav */
     .mobile-menu-btn { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--fg); }
+    /* Responsive */
     @media (max-width: 968px) {
       .hero-grid { grid-template-columns: 1fr; gap: 40px; text-align: center; }
       .hero-cta { justify-content: center; }
@@ -98,7 +116,7 @@
       <nav>
         <a href="#home" class="logo">
           <span class="logo-mark">D</span>
-          <span>Daulet - Таргетолог</span>
+          <span>Daulet · Таргетолог</span>
         </a>
         <div class="menu" id="mainMenu">
           <a href="#about">Обо мне</a>
@@ -106,7 +124,7 @@
           <a href="#cases">Кейсы</a>
           <a href="#reviews">Отзывы</a>
           <a href="#contacts">Контакты</a>
-          <a class="btn" href="https://wa.me/77773660028?text=Здравствуйте! Заинтересованы в настройке рекламы" target="_blank" rel="noopener">Обсудить проект</a>
+          <a class="btn" href="https://wa.me/77773660028?text=Здравствуйте!%20Заинтересованы%20в%20настройке%20рекламы" target="_blank" rel="noopener">Обсудить проект</a>
         </div>
         <button class="mobile-menu-btn" id="menuToggle">☰</button>
       </nav>
@@ -117,7 +135,7 @@
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow">Таргетинг: Instagram - Facebook - TikTok</span>
+          <span class="eyebrow">📈 Таргетинг: Instagram • Facebook • TikTok</span>
           <h1>Увеличиваю продажи и привлекаю клиентов через рекламу в соцсетях</h1>
           <p class="text-lead">Создаю и запускаю рекламные кампании, которые приносят прибыль. Работаю с малым и средним бизнесом. Фокус на результат, аналитику и окупаемость.</p>
           <div class="hero-cta">
@@ -140,7 +158,7 @@
           </div>
         </div>
         <div class="portrait">
-          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=900&q=80" alt="Таргетолог Daulet">
+          <img loading="eager" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=900&q=80" alt="Таргетолог Daulet" />
         </div>
       </div>
     </section>
@@ -165,12 +183,12 @@
           <div class="card">
             <div class="card-icon">✍️</div>
             <h3>Проработанные креативы</h3>
-            <p>Тексты и визуал, которые цепляют внимание и конвертируют. A/B тестирование для поиска идеального сочетания.</p>
+            <p>Тексты и визуал, которые цепляют внимание и конвертируют. А/B тестирование для поиска идеального сочетания.</p>
           </div>
           <div class="card">
             <div class="card-icon">🤝</div>
-            <h3>Прозрачность и отчетность</h3>
-            <p>Вы всегда видите статистику и результаты в режиме реального времени. Еженедельные отчеты с выводами и планами.</p>
+            <h3>Прозрачность и отчётность</h3>
+            <p>Вы всегда видите статистику и результаты в режиме реального времени. Еженедельные отчёты с выводами и планами.</p>
           </div>
         </div>
       </div>
@@ -185,7 +203,7 @@
         <div class="cards-grid">
           <div class="card">
             <h3>Полное ведение рекламы</h3>
-            <p>От анализа ниши и создания креативов до запуска кампаний, оптимизации и полной отчетности. Идеально для тех, кто хочет результат "под ключ".</p>
+            <p>От анализа ниши и создания креативов до запуска кампаний, оптимизации и полной отчётности. Идеально для тех, кто хочет результат «под ключ».</p>
             <p><strong>От 90 000 тг/мес</strong></p>
           </div>
           <div class="card">
@@ -215,27 +233,27 @@
         </div>
         <div class="cases-grid">
           <div class="card case-card">
-            <img src="https://images.unsplash.com/photo-1556155092-490a1ba16284?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=900&q=80" alt="Кейс: Интернет-магазин косметики">
+            <img src="https://images.unsplash.com/photo-1556155092-490a1ba16284?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=900&q=80" alt="Кейс: Интернет-магазин косметики" loading="lazy" />
             <span class="case-tag">E-commerce</span>
             <h3>Интернет-магазин косметики</h3>
             <p><strong>Задача:</strong> Увеличить онлайн-продажи в условиях растущей конкуренции.</p>
             <p><strong>Результат за 3 месяца:</strong></p>
             <ul>
-              <li>ROMI - 320%</li>
-              <li>Стоимость заказа - на 40% ниже рынка</li>
+              <li>ROMI — 320%</li>
+              <li>Стоимость заказа — на 40% ниже рынка</li>
               <li>+450 продаж с рекламы</li>
             </ul>
           </div>
           <div class="card case-card">
-            <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=900&q=80" alt="Кейс: Стоматологическая клиника">
+            <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=900&q=80" alt="Кейс: Стоматологическая клиника" loading="lazy" />
             <span class="case-tag">Медицина</span>
             <h3>Стоматологическая клиника</h3>
             <p><strong>Задача:</strong> Привлечение пациентов на дорогостоящие услуги (имплантация, виниры).</p>
             <p><strong>Результат за 2 месяца:</strong></p>
             <ul>
-              <li>Цена лида - 1200 тг</li>
+              <li>Цена лида — 1200 тг</li>
               <li>23 заявки с рекламы</li>
-              <li>Оборот с клиентов - 2.8 млн тг</li>
+              <li>Оборот с клиентов — 2.8 млн тг</li>
             </ul>
           </div>
         </div>
@@ -250,9 +268,9 @@
         </div>
         <div class="cards-grid">
           <div class="card review-card">
-            <p>"Работаем с Daulet уже полгода. Выстроили стабильный поток заявок с рекламы. Цена лида в 2 раза ниже, чем была у прошлого специалиста. Всегда на связи, предлагает решения, видит картину в целом. Рекомендую!"</p>
+            <p>“Работаем с Daulet уже полгода. Выстроили стабильный поток заявок с рекламы. Цена лида в 2 раза ниже, чем была у прошлого специалиста. Всегда на связи, предлагает решения, видит картину в целом. Рекомендую!”</p>
             <div class="review-author">
-              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="Алия" class="review-avatar">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="Алия" class="review-avatar" loading="lazy" />
               <div>
                 <strong>Алия</strong>
                 <div class="fine">Владелец онлайн-магазина</div>
@@ -260,9 +278,9 @@
             </div>
           </div>
           <div class="card review-card">
-            <p>"Заказали разовый запуск для продвижения мастер-класса. Получили в 3 раза больше регистраций, чем планировали! Daulet сам предложил несколько идей по креативам, которые сработали на ура. Обязательно вернусь."</p>
+            <p>“Заказали разовый запуск для продвижения мастер-класса. Получили в 3 раза больше регистраций, чем планировали! Daulet сам предложил несколько идей по креативам, которые сработали на ура. Обязательно вернусь.”</p>
             <div class="review-author">
-              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="Арман" class="review-avatar">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="Арман" class="review-avatar" loading="lazy" />
               <div>
                 <strong>Арман</strong>
                 <div class="fine">Организатор мероприятий</div>
@@ -279,7 +297,7 @@
           <h2>Готовы увеличить продажи?</h2>
           <p class="text-lead">Обсудим вашу задачу и найдём лучшее решение. Напишите мне в удобный мессенджер.</p>
           <div class="hero-cta">
-            <a class="btn" href="https://wa.me/77773660028?text=Здравствуйте! Хочу обсудить настройку рекламы" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn" href="https://wa.me/77773660028?text=Здравствуйте!%20Хочу%20обсудить%20настройку%20рекламы" target="_blank" rel="noopener">WhatsApp</a>
             <a class="btn secondary" href="https://t.me/your_telegram" target="_blank" rel="noopener">Telegram</a>
           </div>
           <p class="fine">Отвечаю в течение 15 минут в рабочее время</p>
@@ -293,9 +311,9 @@
       <div class="footer-grid">
         <div class="fine">© <span id="y"></span> Daulet. Таргетолог. Все права защищены.</div>
         <div class="social-links">
-          <a href="https://www.instagram.com/your_profile/" target="_blank" rel="noopener">Instagram</a>
-          <a href="#" target="_blank" rel="noopener">Facebook</a>
-          <a href="#" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.instagram.com/your_profile/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+          <a href="#" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+          <a href="#" target="_blank" rel="noopener" aria-label="TikTok">TikTok</a>
         </div>
       </div>
     </div>
@@ -303,13 +321,12 @@
 
   <script>
     document.getElementById('y').textContent = new Date().getFullYear();
+    // Mobile Menu Toggle
     const menuToggle = document.getElementById('menuToggle');
     const mainMenu = document.getElementById('mainMenu');
-    if (menuToggle && mainMenu) {
-      menuToggle.addEventListener('click', function() {
-        mainMenu.classList.toggle('active');
-      });
-    }
+    menuToggle.addEventListener('click', () => {
+      mainMenu.classList.toggle('active');
+    });
   </script>
 </body>
 </html>
